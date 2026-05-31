@@ -1,0 +1,6 @@
+{
+  "name": "CV Generator",
+  "description": "Premium, modern, and minimalist CV/Resume Builder with live real-time previews, custom style selections, and high-quality PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

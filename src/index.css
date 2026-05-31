@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+/* Custom premium dark scrollbar styling */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.2);
+  border-radius: 9999px;
+  transition: all 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.4);
+}
+
+/* Glassmorphic border glow animations and cards */
+.elegant-dark-glow {
+  box-shadow: 0 0 20px 1px rgba(99, 102, 241, 0.05), inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.elegant-gold-glow {
+  box-shadow: 0 0 25px -5px rgba(234, 179, 8, 0.1), inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Shadow styling to mimic A4 paper in editor */
+.a4-paper-shadow {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5), 0 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Dynamic Elegant Dark mesh grid background */
+.elegant-mesh-bg {
+  background-color: #030712;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.08) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.03) 0px, transparent 50%);
+}
+
+/* Interactive range slider */
+.excel-range {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.excel-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #6366f1;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  transition: transform 0.1s, background-color 0.1s;
+}
+.excel-range::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  background: #818cf8;
+}
+
+/* Custom typography settings for print */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+}
